@@ -1,4 +1,4 @@
-const VERSION = 'v0.1.4';
+const VERSION = 'v0.1.5';
 const CACHE = `material-list-${VERSION}`;
 const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting())));
