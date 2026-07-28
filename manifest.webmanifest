@@ -1,0 +1,10 @@
+{
+  "name": "材料清單拍照助手",
+  "short_name": "材料清單",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#173f35",
+  "lang": "zh-Hant",
+  "icons": []
+}
